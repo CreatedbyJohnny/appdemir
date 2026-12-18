@@ -1,0 +1,11 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// Die Verbindungs-URL steht in prisma.config.ts.
+// Modelle entstehen mit dem ersten Feature (F-001) als Prisma-Migration.

@@ -4,11 +4,11 @@ Briefing für den Coding-Agenten. Lies diese Datei zu Beginn jeder Session, dana
 
 ## Projekt
 
-<Ein Satz: Was macht die App, für wen?> Fachliche Grundlage ist `SPEC.md` im Repo-Root. Ändere die SPEC.md nie ohne Rückfrage.
+Eine Web-App für die Arztpraxis Dr. Demir, mit der Patientinnen und Patienten online Termine buchen und Wiederholungsrezepte anfragen können, während MFA und Ärztinnen Termine, Sprechzeiten und Rezeptfreigaben verwalten. Fachliche Grundlage ist `SPEC.md` im Repo-Root. Ändere die SPEC.md nie ohne Rückfrage.
 
 ## Stack
 
-- Framework: <z. B. Next.js>
+- Framework: Next.js
 - Datenbank: SQLite über Prisma 7 (lokale Datei, kein Server). Installieren mit `npm install prisma@7 @prisma/client@7`, keine Vorabversion.
 - UI: Tailwind CSS, Gestaltung siehe Abschnitt „Design“
 - Start: `npm run dev`, danach http://localhost:3000
